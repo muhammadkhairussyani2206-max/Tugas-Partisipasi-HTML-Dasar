@@ -1,6 +1,4 @@
-/* Praktikum 3 - 03-semantik.css: CSS eksternal untuk halaman semantik */
 
-/* Selector elemen: halaman secara umum */
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -8,7 +6,6 @@ body {
     background-color: #f4f6f8;
 }
 
-/* Kepala halaman: ribbon hijau dengan menu mendatar */
 header {
     background-color: #14532d;
     color: #ffffff;
@@ -38,14 +35,12 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Konten utama: kolom tengah dengan lebar maksimal */
 main {
     max-width: 900px;
     margin: 0 auto;
     padding: 24px 16px;
 }
 
-/* Setiap artikel tampil sebagai kartu */
 article {
     background-color: #ffffff;
     border: 1px solid #cfd8dc;
