@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 2 — Teks, Link, dan Gambar dengan CSS Internal</title>
+    <!-- CSS internal: aturan ditulis di dalam elemen <style> pada <head> -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 16px;
+        }
+        h1 { color: #14532d; }
+        a { color: #14532d; font-weight: bold; }
+        a:hover { background-color: #e6f4ea; text-decoration: none; }
+        code {
+            background-color: #eef2f7;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        figure { margin: 24px 0; }
+        img { max-width: 100%; height: auto; border-radius: 8px; }
+        figcaption { color: #555555; font-size: 14px; text-align: center; }
+        blockquote {
+            border-left: 4px solid #14532d;
+            background-color: #f4f6f8;
+            margin: 24px 0;
+            padding: 8px 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="judul-utama">Praktikum 2: Teks, Link, dan Gambar</h1>
+
+    <p>
+        Navigasi cepat (tautan jangkar):
+        <a href="#judul-utama">Ke Judul Utama</a> |
+        <a href="#bagian-gambar">Ke Gambar pada Halaman</a>
+    </p>
+
+    <p>
+        Kunjungi situs
+        <a href="https://mozilla.org" target="_blank" rel="noopener">
+            MDN Web Docs</a>
+        untuk referensi HTML. Link eksternal terbuka di tab baru karena
+        menggunakan atribut <code>target="_blank"</code>.
+    </p>
+
+    <p>
+        Kembali ke <a href="01-struktur-dasar.html">Praktikum 1</a>
+        (link relatif dalam folder yang sama).
+    </p>
+
+    <h2 id="bagian-gambar">Gambar pada Halaman</h2>
+        <figure>
+        <img src="https://picsum.photos"
+             alt="Ilustrasi gambar contoh dari picsum.photos"
+             width="800" height="450">
+        <figcaption>Gambar 2.1 Contoh penggunaan elemen img dan figure.</figcaption>
+    </figure>
+
+    <blockquote>
+        "HTML adalah bahasa markup standar untuk membuat halaman web."
+        <cite>— MDN Web Docs</cite>
+    </blockquote>
+</body>
+</html>
