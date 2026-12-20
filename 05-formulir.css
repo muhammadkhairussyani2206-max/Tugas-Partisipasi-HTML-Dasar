@@ -1,6 +1,4 @@
-/* Praktikum 5 - form.css: CSS eksternal untuk formulir */
 
-/* Selector elemen: halaman secara umum */
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -14,7 +12,7 @@ h1 {
     margin-top: 32px;
 }
 
-/* Formulir tampil sebagai kartu di tengah halaman */
+
 form {
     background-color: #ffffff;
     max-width: 560px;
@@ -29,8 +27,6 @@ label {
     font-weight: bold;
 }
 
-/* Hanya input teks, email, tel, dan select yang dibuat selebar formulir;
-   checkbox dan radio dikecualikan agar tidak ikut membesar */
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -44,7 +40,6 @@ select {
     font-size: 15px;
 }
 
-/* Fokus: garis luar hijau sebagai penanda kendali yang aktif */
 input:focus,
 select:focus {
     outline: 2px solid #14532d;
@@ -63,7 +58,6 @@ fieldset label {
     margin-right: 16px;
 }
 
-/* Tombol kirim dan atur ulang */
 button {
     background-color: #14532d;
     color: #ffffff;
